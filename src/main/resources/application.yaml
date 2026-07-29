@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: SpringBootEmployeeManagement
+
+  datasource:
+    url: jdbc:sqlserver://TNS-IT-DESKTOP;instanceName=SQLEXPRESS;databaseName=EmployeeManagementDB;integratedSecurity=true;encrypt=false;trustServerCertificate=true
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+        implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8082
